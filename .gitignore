@@ -1,0 +1,37 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# SQLite temp/runtime files
+*.db-shm
+*.db-wal
+
+# Keep main SQLite database
+!tasks.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet packages
+packages/
+
+# Publish output
+publish/
+
+# Temporary files
+*.tmp
+*.temp

@@ -3806,11 +3806,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\deonb\\OneDrive\\Desktop\\typescript project\\taskmanagementsystem\\taskmanagementsystem.csproj",
+      "projectUniqueName": "C:\\Users\\deonb\\OneDrive\\Desktop\\Task Management System\\PROJECT\\TASK_MANAGEMENT_SYSTEM\\taskmanagementsystem.csproj",
       "projectName": "taskmanagementsystem",
-      "projectPath": "C:\\Users\\deonb\\OneDrive\\Desktop\\typescript project\\taskmanagementsystem\\taskmanagementsystem.csproj",
+      "projectPath": "C:\\Users\\deonb\\OneDrive\\Desktop\\Task Management System\\PROJECT\\TASK_MANAGEMENT_SYSTEM\\taskmanagementsystem.csproj",
       "packagesPath": "C:\\Users\\deonb\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\deonb\\OneDrive\\Desktop\\typescript project\\taskmanagementsystem\\obj\\",
+      "outputPath": "C:\\Users\\deonb\\OneDrive\\Desktop\\Task Management System\\PROJECT\\TASK_MANAGEMENT_SYSTEM\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\deonb\\AppData\\Roaming\\NuGet\\NuGet.Config"
