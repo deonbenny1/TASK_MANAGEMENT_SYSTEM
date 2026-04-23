@@ -1,0 +1,51 @@
+@model List<taskmanagementsystem.Models.TaskItem>
+
+@{
+    ViewData["Title"] = "Task List";
+}
+
+<div style="padding:40px;">
+
+    <h1 style="text-align:center; color:#0d6efd;">Task List</h1>
+
+    <br />
+
+    <a href="/Task/Create"
+       style="background:#198754;
+              color:white;
+              padding:12px 20px;
+              text-decoration:none;
+              border-radius:8px;">
+        + Add Task
+    </a>
+
+    <br /><br />
+
+    <table style="width:100%; border-collapse:collapse; text-align:center;">
+
+        <tr style="background:#0d6efd; color:white;">
+            <th style="padding:12px;">Task</th>
+            <th>Due Date</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td style="padding:12px;">@item.Title</td>
+                <td>@item.DueDate</td>
+                <td>@item.Priority</td>
+                <td>@item.Status</td>
+                <td>
+                    <a href="/Task/Edit/@item.Id">Edit</a> |
+                    <a href="/Task/Delete/@item.Id">Delete</a> |
+                    <a href="/Task/Complete/@item.Id">Complete</a>
+                </td>
+            </tr>
+        }
+
+    </table>
+
+</div>
